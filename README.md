@@ -4,7 +4,7 @@ This example trains a small Gaussian autoregressive forecaster on a generated me
 
 Three runs share the same sampled peak forecasts and generation-latency trace. Two compare signed error-quantified conformal inference (ECI) and online gradient descent (OGD) on six interleaved lanes. The third adds 120 seconds of feedback delay and uses eight interleaved lanes.
 
-The example illustrates the interleaved, signed-feedback variant. The research protocol uses parallel lanes, a shared one-sided update, and selected representative windows. The pretrained research model and its representative-based update are outside the scope of this implementation. All included observations are synthetic.
+The example illustrates the interleaved, signed-feedback variant. The research protocol issues predictions on six interleaved routes and shares a one-sided correction across them. Mature errors are aggregated into representatives in fixed 540-second arrival-time blocks; the global issuance step remains 60 seconds. The pretrained research model and its representative-based update are outside the scope of this implementation. All included observations are synthetic.
 
 ## Run
 
