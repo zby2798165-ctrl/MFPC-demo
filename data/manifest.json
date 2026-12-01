@@ -1,0 +1,13 @@
+{
+  "seed": 1403,
+  "unit": "percent CH4 (synthetic)",
+  "sample_period_seconds": 1,
+  "partition_lengths": {
+    "train": 3000,
+    "development": 1800,
+    "calibration": 3600,
+    "test": 4200
+  },
+  "partition_rule": "independent generated chronology blocks; no history or target crosses a role",
+  "test_labels": "computed only after complete future observations arrive; no separate future label API"
+}

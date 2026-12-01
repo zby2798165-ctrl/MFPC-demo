@@ -1,0 +1,1 @@
+{"seed":1403,"threads":1,"history":600,"horizon":360,"target_start":181,"stride":60,"paths":12,"alpha":0.2,"eta":0.02,"rho":0.1,"threshold":1.0,"cooldown":60,"train_steps":90,"learning_rate":0.01,"additional_delay":120}
